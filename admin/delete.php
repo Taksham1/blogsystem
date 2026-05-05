@@ -16,7 +16,7 @@ if (isset($_GET['id']) && !empty($_GET['id'])) {
     $blog = $stmt->fetch();
     
     if ($blog) {
-        if (!empty($blog['image']) && !str_starts_with($blog['image'], 'default_')) {
+        if (!empty($blog['image'])) {
             $img_path = '../uploads/' . $blog['image'];
             if (file_exists($img_path)) {
                 unlink($img_path);

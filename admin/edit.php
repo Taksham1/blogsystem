@@ -115,7 +115,7 @@ $categories = $pdo->query("SELECT * FROM categories ORDER BY name ASC")->fetchAl
                 
                 <div class="filter-group">
                     <label>Current Image</label>
-                    <?php if(!empty($blog['image']) && !str_starts_with($blog['image'], 'default_')): ?>
+                    <?php if(!empty($blog['image'])): ?>
                         <div><img src="../uploads/<?= $blog['image'] ?>" width="150" style="border-radius:8px; margin-bottom: 10px;"></div>
                     <?php else: ?>
                         <p>No custom image uploaded.</p>

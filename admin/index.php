@@ -63,7 +63,7 @@ $blogs = $stmt->fetchAll();
                                 <td><?= $blog['id'] ?></td>
                                 <td>
                                     <?php 
-                                        $img = !empty($blog['image']) && !str_starts_with($blog['image'], 'default_') 
+                                        $img = !empty($blog['image']) 
                                             ? '../uploads/'.$blog['image'] 
                                             : 'https://via.placeholder.com/50x50';
                                     ?>

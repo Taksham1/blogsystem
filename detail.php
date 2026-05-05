@@ -20,11 +20,7 @@ $imgUrl = '';
 if (empty($blog['image'])) {
     $imgUrl = 'https://via.placeholder.com/800x400?text=' . urlencode('No Image');
 } else {
-    if (strpos($blog['image'], 'default_') === 0) {
-        $imgUrl = 'https://via.placeholder.com/800x400?text=' . urlencode($blog['category_name']);
-    } else {
-        $imgUrl = 'uploads/' . htmlspecialchars($blog['image']);
-    }
+    $imgUrl = 'uploads/' . htmlspecialchars($blog['image']);
 }
 ?>
 <!DOCTYPE html>
